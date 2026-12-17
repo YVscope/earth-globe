@@ -1,0 +1,39 @@
+{
+  "three": "0.187.0",
+  "day": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg",
+    "bytes": 4565076,
+    "w": 8192,
+    "h": 4096
+  },
+  "night": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg",
+    "bytes": 3144468,
+    "w": 8192,
+    "h": 4096
+  },
+  "bump": {
+    "url": "https://cdn.jsdelivr.net/npm/three-globe@2.45.7/example/img/earth-topology.png",
+    "bytes": 378243,
+    "w": 2048,
+    "h": 1024
+  },
+  "water": {
+    "url": "https://cdn.jsdelivr.net/npm/three-globe@2.45.7/example/img/earth-water.png",
+    "bytes": 430200,
+    "w": 1600,
+    "h": 800
+  },
+  "clouds": {
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg",
+    "bytes": 11619184,
+    "w": 8192,
+    "h": 4096
+  },
+  "coast": {
+    "url": "https://cdn.jsdelivr.net/gh/nvkelso/natural-earth-vector@v5.1.2/geojson/ne_50m_coastline.geojson",
+    "bytes": 1640858,
+    "w": 0,
+    "h": 0
+  }
+}

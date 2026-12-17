@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Глобус</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="viewport"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="haze" aria-hidden="true"></div>
+
+  <aside class="panel">
+    <header>
+      <p class="eyebrow">Живая модель Земли</p>
+      <h1>Глобус</h1>
+      <p class="lede">Светящиеся места, мягкий свет и орбита, которая замирает, пока вы смотрите.</p>
+    </header>
+    <div class="list-head">
+      <span>Интересные места</span>
+      <span id="count"></span>
+    </div>
+    <ul id="list" class="list"></ul>
+    <section id="detail" class="detail" aria-live="polite"></section>
+    <div class="controls">
+      <button id="spin" type="button" aria-pressed="true">Автоповорот</button>
+      <div class="zoom">
+        <button id="zoom-in" type="button" aria-label="Приблизить">+</button>
+        <button id="zoom-out" type="button" aria-label="Отдалить">−</button>
+      </div>
+    </div>
+    <p class="hint">Тяните глобус, колесо приближает, точка или строка списка переносит камеру.</p>
+    <p class="credit">Текстуры Solar System Scope · берега Natural Earth</p>
+  </aside>
+
+  <p id="status" class="status">Медленное вращение</p>
+
+  <div id="loader">
+    <div class="loader-card">
+      <div class="ring" aria-hidden="true"></div>
+      <p>Собираем Землю</p>
+      <strong id="progress">0%</strong>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.js",
+      "three/addons/": "./vendor/addons/"
+    }
+  }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
